@@ -1,0 +1,12 @@
+# --- Public input (commitment) ---
+public_commit = "0x109ab248c7e49270a9a43a944eafc900d5a73faedc6214a816822b1041ce218e" # <-- from Python script
+
+# --- Private witnesses ---
+vote = "1"      # Candidate choice
+salt = "1234"  # Random nonce
+
+# --- One-hot encoding (for K=4 candidates) ---
+b0 = "1"
+b1 = "0"
+b2 = "0"
+b3 = "0"

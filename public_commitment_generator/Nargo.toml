@@ -1,0 +1,6 @@
+[package]
+name = "public_commitment_generator"
+type = "bin"
+authors = ["Eric-droid"]
+
+[dependencies]
